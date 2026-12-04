@@ -9,27 +9,20 @@
 \usepackage{graphicx}
 \usepackage{tabularx}
 \usepackage{multicol}
-
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 \fancyfoot{}
-
-% Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
 \addtolength{\topmargin}{-.5in}
 \addtolength{\textheight}{1.0in}
-
 \urlstyle{same}
-
-% Sections formatting
+\setlength{\emergencystretch}{2em}
 \titleformat{\section}{\large\bfseries}{}{0em}{}
-\titlespacing{\section}{0pt}{6pt}{2pt}
-
-% Custom commands
+\titlespacing{\section}{0pt}{5pt}{2pt}
 \newcommand{\resumeItem}[1]{\item{\small{#1}}}
 \newcommand{\resumeSubheading}[4]{
   \vspace{1pt}\textbf{#1} \hfill #2\\
@@ -37,32 +30,29 @@
 }
 \newcommand{\resumeSubItem}[2]{\resumeItem{\textbf{#1}{: #2}}}
 \newcommand{\resumeSubSection}[2]{\item\textbf{#1} --- #2}
-
-% Document
 \begin{document}
-
-%==================== HEADER ====================
+\setlength{\parindent}{0pt}
 \begin{center}
-    {\LARGE \scshape Cesar Alan Torres} \\ 
+    {\LARGE \scshape Cesar Alan Torres} \\
     \vspace{1pt}
     Tijuana, B.C., Mexico $\cdot$ \href{mailto:catq2596@gmail.com}{catq2596@gmail.com} $\cdot$ \href{https://cesartorres.org}{cesartorres.org} \\
 \end{center}
-
-%==================== ABOUT ====================
 \section*{About Me}
-Machine Learning and AI Researcher with an academic background in Soft Computing and Computer Vision. Passionate about Linux, self-hosting, and implementing SOTA models tailored to edge devices.
-
-%==================== EXPERIENCE ====================
+AI Engineer and Machine Learning Researcher specializing in generative AI, agentic workflows, computer vision, and edge AI deployment.
 \section*{Experience}
 \resumeSubheading{Thermo Fisher Scientific}{Nov 2024 -- Present}{Software Developer II — Tijuana, MX}{}
 \begin{itemize}[leftmargin=0.15in, itemsep=2pt, topsep=2pt, parsep=0pt]
-  \item Designed and developed GeneAI.
-  \item Integrated LLMs including GPT, Claude, and various open-source LLMs within a secure, private deployment environment.
-  \item Built internal infrastructure for managing embeddings, routing logic, and response generation.
-  \item Enabled dynamic AI agent creation to support organization-wide automation and task handling.
-  \item Contributed to a fully customizable, ChatGPT-style interface with complete control over UX and model governance.
+  \item[] \textbf{GeneAI --- Enterprise Generative AI Platform}
+  \item Designed and developed GeneAI, an enterprise generative AI platform.
+  \item Integrated proprietary and open-source LLMs, including GPT and Claude, within a secure, private deployment environment.
+  \item Built internal infrastructure for embeddings, model routing, and response generation.
+  \item Enabled dynamic AI agent creation and contributed to a customizable ChatGPT-style interface with control over UX and model governance.
+  \item[] \textbf{Agentic AI \& Intelligent Automation}
+  \item Designed and developed LLM-powered agentic workflows for enterprise email and business process automation.
+  \item Integrated Flowise, UiPath, and OpenAI Agents SDK to orchestrate AI-driven automation workflows.
+  \item Implemented intelligent email classification, structured data extraction, contextual routing, and business logic execution.
+  \item Combined LLM-based decision-making with deterministic automation to streamline enterprise operational processes.
 \end{itemize}
-
 \resumeSubheading{Samsung Research Tijuana}{Feb 2023 -- Nov 2024}{Machine Learning Engineer — Tijuana, MX}{}
 \begin{itemize}[leftmargin=0.15in, itemsep=2pt, topsep=2pt, parsep=0pt]
   \item Adapted SOTA models to develop proof-of-concept systems.
@@ -70,17 +60,10 @@ Machine Learning and AI Researcher with an academic background in Soft Computing
   \item Implemented real-time CV models (Face Recognition, Action Recognition).
   \item Deployed LLMs/VLMs optimized for edge devices.
 \end{itemize}
-
 \resumeSubheading{Sistemas Audiovisuales Tijuana}{Jul 2011 -- Jan 2021}{Audio and Illumination Technician — Tijuana, MX}{}
 \begin{itemize}[leftmargin=0.15in, itemsep=2pt, topsep=2pt, parsep=0pt]
-  \item Operated and maintained audio, video, and lighting systems for a wide range of live events and conferences.
-  \item Handled stage setup, technical logistics, and on-site troubleshooting to ensure smooth event execution.
-  \item Oversaw end-to-end event production, including equipment configuration and coordination with performers or speakers.
-  \item Contributed across multiple roles as part of a family-run business, including client communication, planning, and general operations.
+  \item Managed audiovisual systems, technical logistics, and troubleshooting for live events.
 \end{itemize}
-
-
-%==================== EDUCATION ====================
 \section*{Education}
 \begin{tabularx}{\textwidth}{@{}Xr@{}}
 \textbf{ScD. in Computer Science} & 2024 -- 2028 \\
@@ -95,53 +78,39 @@ Thesis: Deep Fuzzy Neural Learning Models & \\
 \textit{Cetys Universidad Tijuana} & \\
 Cum Laude, Specialization in Computer Vision & \\
 \end{tabularx}
-
-%==================== SKILLS ====================
+\newpage
 \section*{Skills}
 \begin{itemize}[leftmargin=0.15in, itemsep=2pt]
   \item \textbf{Programming:} Python, C++, C, Java, JavaScript, MATLAB
+  \item \textbf{Generative AI \& Automation:} LLMs, AI Agents, Agentic Workflows, OpenAI Agents SDK, Flowise, UiPath, RPA, Workflow Orchestration
   \item \textbf{ML Frameworks:} PyTorch, TensorFlow, Scikit-learn, Keras
   \item \textbf{Data Science:} NumPy, Pandas, SciPy, XGBoost, Matplotlib
   \item \textbf{Web:} HTML, CSS, React, Angular
   \item \textbf{Tools:} Git, Docker, Hugging Face, RoboFlow, Jira
   \item \textbf{Operating Systems:} Linux (Debian, Ubuntu, Arch), Windows, macOS
   \item \textbf{Cloud:} AWS (EC2, Lambda, S3), GCP (Compute Engine, SQL DBs)
-  \item \textbf{Self-Hosting Services:} Pi-hole, NextCloud, Game Servers, Samba, Nginx, Wireguard
+  \item \textbf{Self-Hosting Services:} Nginx, WireGuard, Samba, Nextcloud
 \end{itemize}
-
-%==================== LANGUAGES ====================
 \section*{Languages}
 Spanish (Native), English (Advanced C1), German (Basic)
-
-%==================== AWARDS ====================
 \section*{Awards}
 \begin{itemize}[leftmargin=0.15in]
   \resumeItem{1st Place: AI Hackathon by AiLabSchool, 2022 (Microsoft-sponsored)}
   \resumeItem{127th Place: IBM Behind the Code Marathon, 2020 (50,000+ participants)}
   \resumeItem{Outstanding Project: Engineering Project Fair, Cetys Universidad, 2019}
 \end{itemize}
-
-%==================== Publications ====================
 \section*{Selected Publications}
 \begin{itemize}[leftmargin=0.15in]
   \item Fuzzy Edge Detection as a Preprocessing Layer in Deep Neural Networks for Guitar Classification. \textit{Sensors}, 2022. \href{https://doi.org/10.3390/s22155892}{doi:10.3390/s22155892}
-  \item Traffic Sign Recognition Using Fuzzy Preprocessing and Deep Neural Networks. \textit{Springer SCI}, 2023. \href{https://doi.org/10.1007/978-3-031-28999-6_5}{doi:10.1007/978-3-031-28999-6\_5}
-  \item Fuzzy CNN Model Applied to Classification Problems. \textit{J. of Intelligent \& Fuzzy Systems}, 2024. \href{http://doi.org/10.3233/JIFS-219369}{doi:10.3233/JIFS-219369}
-  \item Type-2 Fuzzy Image Enhancement to Improve the Performance of Convolutional Neural Networks. \textit{ISCMI}, 2023. \href{http://doi.org/10.1109/ISCMI59957.2023.10458559}{doi:10.1109/ISCMI59957.2023.10458559}
+  \item Traffic Sign Recognition Using Fuzzy Preprocessing and Deep Neural Networks. \textit{Springer SCI}, 2023. \href{https://doi.org/10.1007/978-3-031-28999-6_5}{\nolinkurl{doi:10.1007/978-3-031-28999-6_5}}
+  \item Fuzzy CNN Model Applied to Classification Problems. \textit{J. of Intelligent \& Fuzzy Systems}, 2024. \href{http://doi.org/10.3233/JIFS-219369}{\nolinkurl{doi:10.3233/JIFS-219369}}
+  \item Type-2 Fuzzy Image Enhancement to Improve the Performance of Convolutional Neural Networks. \textit{ISCMI}, 2023. \href{http://doi.org/10.1109/ISCMI59957.2023.10458559}{\nolinkurl{doi:10.1109/ISCMI59957.2023.10458559}}
   \item Torres, C., Gonzalez, C.I. (2025). \textit{Automated Insights: LLMs in Neurodegenerative Disease Research and Comparison}. In: Martínez-Villaseñor, L., et al. \textit{Advances in Computational Intelligence. MICAI 2024 International Workshops}. Lecture Notes in Computer Science, vol 15464. Springer, Cham. \href{https://doi.org/10.1007/978-3-031-83879-8_9}{doi:10.1007/978-3-031-83879-8\_9}
   \item Torres, C., Gonzalez, C.I., Garcia, M., \& Merelo-Guervos, J. (2025). \textit{Efficient Domain-Specific LLMs: Energy Profiling in Medical QA Tasks}. Accepted for presentation and publication at IJCNN 2025, Rome, Italy.
 \end{itemize}
-
-%==================== Presentations ====================
 \section*{Selected Presentations}
 \begin{itemize}[leftmargin=0.15in]
-  \item Deep Neural Network Approach for Guitar Type Classification in Real Time. VII Congreso Internacional de Investigación, UABC, Apr 2022.
-  \item Fuzzy Convolutional Layer in Deep Neural Networks for Feature Extraction. ISCI 2022, TecNM, Aug 2022.
-  \item Type-2 Fuzzy Image Enhancement to Improve the Performance of Convolutional Neural Networks. ISCMI 2023, CDMX.
-  \item Fuzzy Convolutional Neural Network Model Applied to Classification Problems. CCAIS 2023.
   \item LLMs Oriented to Neurodegenerative Research. ISCI 2024, TecNM.
   \item Type-2 Fuzzy Deep Learning Approach Applied to Classify Alzheimer's Disease. IPN-CITEDI, AI and Quantum Computing Seminar 2024.
-  \item Automated Insights: LLMs in Neurodegenerative Disease Research and Comparison. MICAI 2024, SMIA Workshop.
 \end{itemize}
-
 \end{document}
